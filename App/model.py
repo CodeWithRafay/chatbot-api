@@ -1,7 +1,7 @@
 import requests
 
 API_URL = "https://api-inference.huggingface.co/models/mistralai/Mistral-7B-Instruct-v0.1"
-HEADERS = {"Authorization": "Bearer YOUR_HF_API_KEY"}
+HEADERS = {"Authorization": "Bearer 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"}
 
 def generate_response(prompt):
     formatted_prompt = f"""
